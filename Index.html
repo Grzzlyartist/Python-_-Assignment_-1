@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator | Clean Design</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <i class="fas fa-calculator"></i>
+            <h1>GrizzlyCalc.</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="#"><i class="fas fa-tools"></i> Features</a></li>
+                <li><a href="#"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Calculator Section -->
+    <section class="calculator-section">
+        <div class="container">
+            <div class="calculator-container">
+                <div class="calculator-header">
+                    <h2>GrizzlyCalc</h2>
+                    <p>Simple yet powerful calculations at your fingertips</p>
+                </div>
+                
+                <div class="display" id="display">
+                    0
+                </div>
+                
+                <div class="input-group">
+                    <label for="num1">First Number:</label>
+                    <input type="number" id="num1" placeholder="Enter a number" step="any">
+                </div>
+                
+                <div class="input-group">
+                    <label for="operation">Operation:</label>
+                    <select id="operation">
+                        <option value="add">Addition (+)</option>
+                        <option value="subtract">Subtraction (-)</option>
+                        <option value="multiply">Multiplication (×)</option>
+                        <option value="divide">Division (÷)</option>
+                    </select>
+                </div>
+                
+                <div class="input-group">
+                    <label for="num2">Second Number:</label>
+                    <input type="number" id="num2" placeholder="Enter a number" step="any">
+                </div>
+                
+                <div class="error" id="error"></div>
+                
+                <div class="btn-group">
+                    <button class="calculate-btn" id="calculate">
+                        <i class="fas fa-calculator"></i> Calculate
+                    </button>
+                    <button class="reset-btn" id="reset">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+                
+                <div class="result-container" id="resultContainer">
+                    <div class="result-title">Calculation Result</div>
+                    <div class="result" id="result"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section class="feedback-section">
+        <div class="container">
+            <div class="feedback-container">
+                <div class="feedback-header">
+                    <h2>Share Your Feedback</h2>
+                    <p>We value your opinion to improve our calculator</p>
+                </div>
+                
+                <form class="feedback-form" id="feedbackForm">
+                    <div class="input-group">
+                        <label for="name">Your Name:</label>
+                        <input type="text" id="name" placeholder="Enter your name">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" placeholder="Enter your email">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="message">Your Feedback:</label>
+                        <textarea id="message" placeholder="What do you think about our calculator?"></textarea>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label>How would you rate this calculator?</label>
+                        <div class="rating">
+                            <input type="radio" id="star5" name="rating" value="5">
+                            <label for="star5">★</label>
+                            <input type="radio" id="star4" name="rating" value="4">
+                            <label for="star4">★</label>
+                            <input type="radio" id="star3" name="rating" value="3" checked>
+                            <label for="star3">★</label>
+                            <input type="radio" id="star2" name="rating" value="2">
+                            <label for="star2">★</label>
+                            <input type="radio" id="star1" name="rating" value="1">
+                            <label for="star1">★</label>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> Submit Feedback
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Developer</h3>
+                <p>Hello there, My name is Gerald Msampha . I am a software developer, if you like my work please provide feedback. Thank you!</p>
+                <div class="social-icons">
+                    <a href="https://github.com/Grzzlyartist" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/?hl=en" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://web.facebook.com/?_rdc=1&_rdr#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Reach out</h3>
+                <div class="contact-info">
+                    <div>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Lilongwe, Malawi</span>
+                    </div>
+                    <div>
+                        <i class="fas fa-phone"></i>
+                        <span>+265994790967</span>
+                    </div>
+                    <div>
+                        <i class="fas fa-envelope"></i>
+                        <span>geraldmsampha@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Features</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 GrizzlyCalc. All rights reserved. | Designed with ❤️ for math</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
